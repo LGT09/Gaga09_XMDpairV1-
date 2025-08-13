@@ -1,0 +1,12 @@
+
+services:
+  - type: web
+    name: gaga09-xmd
+    env: node
+    plan: starter
+    region: oregon
+    buildCommand: "npm install"
+    startCommand: "node server.js"
+    envVars:
+      - key: PORT
+        value: 3000

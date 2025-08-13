@@ -1,0 +1,63 @@
+
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>LilGagaTraxx09 Panel v1</title>
+  <link rel="stylesheet" href="/public/style.css"/>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Gaga09 XMD — LilGagaTraxx09 Panel v1</h1>
+      <p class="brand">Created by Lil Gaga Traxx09 © 2025 — Gaga is the King · <a target="_blank" href="https://whatsapp.com/channel/0029Vb6huGcJJhzUGbPbkN3W">Support Channel</a></p>
+    </header>
+
+    <section class="card">
+      <h2>Pairing</h2>
+      <div class="pair-grid">
+        <button id="showQR">Show QR</button>
+        <img id="qr" alt="QR will appear here"/>
+        <button id="getSession">Get Session</button>
+        <textarea id="session" placeholder="Paste session base64 here"></textarea>
+        <button id="setSession">Set Session</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Owners</h2>
+      <input id="owners" placeholder="+263780078177,+263716857999"/>
+      <button id="saveOwners">Save Owners</button>
+    </section>
+
+    <section class="card">
+      <h2>Deploy</h2>
+      <div class="row">
+        <select id="platform">
+          <option>GitHub</option>
+          <option>Render</option>
+          <option>Railway</option>
+          <option>Heroku</option>
+          <option>Netlify</option>
+          <option>Codespaces</option>
+          <option>Hugging Face</option>
+          <option>Koyeb</option>
+          <option>Katabump</option>
+          <option>Talkdove</option>
+          <option>Termux</option>
+        </select>
+        <input id="repo" placeholder="https://github.com/LGT09/your-repo"/>
+        <button id="deployBtn">Deploy</button>
+      </div>
+      <p class="hint">Repo link must be under <b>github.com/LGT09/*</b></p>
+      <pre id="deployOut"></pre>
+    </section>
+
+    <footer>
+      <p>Powered by Vincent Gaga a.k.a Lil Gaga Traxx09 · Channel: <a target="_blank" href="https://whatsapp.com/channel/0029Vb6huGcJJhzUGbPbkN3W">Join here</a></p>
+    </footer>
+  </div>
+  <script src="/public/dashboard.js"></script>
+</body>
+</html>

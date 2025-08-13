@@ -1,0 +1,6 @@
+
+# Netlify is not ideal for long-running Node servers;
+# keep for reference if using Netlify Functions instead.
+[build]
+  command = "echo 'Use Render/Railway/Heroku for persistent server'"
+  publish = "public"

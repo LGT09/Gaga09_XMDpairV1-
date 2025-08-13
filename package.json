@@ -1,0 +1,35 @@
+
+{
+  "name": "Gaga09XMDpairV1",
+  "version": "4.2.0",
+  "description": "Gaga09 XMD — multi-functional WhatsApp bot with QR/session pairing + Awesome Blue web dashboard",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "pm2": "pm2 start ecosystem.config.cjs --env production",
+    "build": "echo 'Nothing to build'"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.7",
+    "express": "^4.19.2",
+    "qrcode": "^1.5.3",
+    "pino": "^9.0.0",
+    "pino-pretty": "^11.0.0",
+    "node-fetch": "^3.3.2",
+    "multer": "^1.4.5-lts.1",
+    "cors": "^2.8.5",
+    "ws": "^8.18.0",
+    "jimp": "^0.22.12",
+    "fluent-ffmpeg": "^2.1.2",
+    "ffmpeg-static": "^5.2.0",
+    "form-data": "^4.0.0",
+    "dotenv": "^16.4.5",
+    "adm-zip": "^0.5.12"
+  },
+  "devDependencies": {
+    "pm2": "^5.3.0",
+    "nodemon": "^3.0.2"
+  }
+}
